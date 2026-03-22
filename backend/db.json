@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "id": "mhthp14u10",
+      "name": "Niketan",
+      "email": "nik@gmail.com",
+      "password": "$2a$10$LVLfX9PtGsWeFpWCawPP1eBWR1ieBe6FZuwGStYIp9ImfJMrQw9DG"
+    },
+    {
+      "id": "mn2aejvymt",
+      "name": "Niketan",
+      "email": "abc@gmail.com",
+      "password": "$2a$10$jaLgSWBzImuqv9JNCIZL5u4K0wnSLP25y7mOhmx0vnehYVHQxtLkO"
+    },
+    {
+      "id": "mn2ah25lhp",
+      "name": "Nik",
+      "email": "nik2@gmail.com",
+      "password": "$2a$10$urBFDObaVAYtq25fwwIcFOFmxDYIgj5RGoUTcSLDzD50dmsg/1a.a"
+    }
+  ],
+  "tasks": []
+}
